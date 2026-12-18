@@ -9,22 +9,22 @@ const disciplines = [
     id: "engineering",
     title: "Engineering",
     icon: Code2,
-    description: "Digital systems from backend architecture to frontend experiences.",
-    skills: ["Python", "Django", "Next.js", "React", "TypeScript", "PostgreSQL", "MySQL", "REST APIs"],
+    description: "Python and Django applications, WordPress websites, and the interfaces in front of them.",
+    skills: ["Python", "Django", "WordPress", "Next.js", "React", "TypeScript", "PostgreSQL", "REST APIs"],
   },
   {
     id: "infrastructure",
-    title: "Infrastructure",
+    title: "ICT Support",
     icon: Cloud,
-    description: "Reliable business IT — networks, cloud, automation and uptime.",
+    description: "Hands-on technical support — networks, Microsoft 365, backups, and keeping people working.",
     skills: ["Microsoft 365", "Azure", "Linux", "Networking", "PowerShell", "Veeam", "Zabbix", "Security"],
   },
   {
     id: "creative",
-    title: "Creative",
+    title: "Design",
     icon: PenTool,
-    description: "Brand identities and digital experiences built to communicate.",
-    skills: ["UI/UX", "Adobe Creative Suite", "Brand Identity", "Web Design", "Print", "Prototyping"],
+    description: "Graphic design for brands — identity, print, and the look of a website.",
+    skills: ["Graphic Design", "Adobe Creative Suite", "Brand Identity", "Web Design", "Print", "UI/UX"],
   },
 ];
 
@@ -38,7 +38,7 @@ export function ExpertiseSection() {
         <SectionHeading
           eyebrow="What I do"
           title="Three disciplines. One way of working."
-          description="I sit at the intersection of software, infrastructure and design — so the work doesn't stall between teams."
+          description="Python and Django, WordPress, graphic design, and ICT support — one person across the work a small business actually needs."
         />
 
         <Reveal className="mt-10 grid grid-cols-1 gap-px overflow-hidden rounded-2xl border border-foreground/12 bg-foreground/10 sm:grid-cols-3">

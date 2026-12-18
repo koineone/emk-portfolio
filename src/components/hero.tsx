@@ -8,16 +8,16 @@ import { ArrowUpRight } from "lucide-react";
 import { NairobiTime } from "@/components/nairobi-time";
 import { Magnetic } from "@/lib/magnetic";
 
-const roles = ["Developer", "Designer", "Systems"];
+const roles = ["Developer", "Designer", "ICT Support"];
 const stack = [
   "Python",
   "Django",
-  "Next.js",
-  "TypeScript",
+  "WordPress",
   "PostgreSQL",
-  "Azure",
-  "Infrastructure",
-  "Brand Design",
+  "Graphic Design",
+  "Microsoft 365",
+  "Networking",
+  "ICT Support",
 ];
 
 function HeroPortrait() {
@@ -137,7 +137,7 @@ export function Hero() {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="mt-6 max-w-xl text-base leading-relaxed text-[color:var(--muted-foreground)] sm:text-lg"
           >
-            Software, infrastructure and creative problem-solving — built around real business outcomes.
+            Python and Django for software. WordPress for business websites. Graphic design and ICT support for the work around them.
           </motion.p>
 
           <motion.div

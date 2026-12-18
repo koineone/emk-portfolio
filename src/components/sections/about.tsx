@@ -50,9 +50,9 @@ export function AboutSection() {
             </Reveal>
             <Reveal delay={0.08} className="mt-5">
               <p className="text-base leading-relaxed text-foreground/70 sm:text-lg">
-                By day I work on software and infrastructure. Beyond that I run{" "}
-                <span className="text-foreground">Bush Bristles</span> — a creative technology studio
-                helping businesses with branding, websites and digital systems.
+                By day I work on software and ICT support. I also design graphics and build WordPress
+                sites for businesses, including the work that runs through{" "}
+                <span className="text-foreground">Bush Bristles</span>.
               </p>
             </Reveal>
 

@@ -16,8 +16,11 @@ export function Footer() {
         <div>
           <p className="font-display text-lg font-semibold tracking-tight text-foreground">Erick Koine</p>
           <p className="mt-1 text-sm text-[color:var(--muted-foreground)]">
-            Developer × Designer × Systems · <NairobiTime />
+            Developer · Designer · ICT · <NairobiTime />
           </p>
+          <Link href="/blog" className="mt-2 inline-block text-sm text-foreground/70 hover:text-foreground">
+            Notes
+          </Link>
         </div>
         <div className="flex items-center gap-2">
           {social.map((s) => (

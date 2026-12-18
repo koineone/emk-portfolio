@@ -7,6 +7,7 @@ import { Footer } from "@/components/footer";
 import { PageTransition } from "@/components/page-transition";
 import { Preloader } from "@/components/preloader";
 import { CustomCursor } from "@/components/custom-cursor";
+import { siteUrl } from "@/lib/site";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -24,11 +25,27 @@ const syne = Syne({
   weight: ["500", "600", "700", "800"],
 });
 
+const description =
+  "Erick Koine builds with Python and Django, designs graphics, and handles ICT support. WordPress websites and technical work from Nairobi.";
+
 export const metadata: Metadata = {
-  title: "Erick Koine — Developer × Designer × Systems",
-  description:
-    "Erick Koine builds technology that solves business problems — from software and infrastructure to digital experiences. Based in Nairobi.",
-  metadataBase: new URL("https://www.example.com"),
+  title: "Erick Koine — Developer, Designer, ICT",
+  description,
+  metadataBase: new URL(siteUrl),
+  openGraph: {
+    title: "Erick Koine — Developer, Designer, ICT",
+    description,
+    url: siteUrl,
+    siteName: "Erick Koine",
+    type: "website",
+    images: [{ url: "/erick.png", alt: "Erick Koine" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Erick Koine — Developer, Designer, ICT",
+    description,
+    images: ["/erick.png"],
+  },
   icons: { icon: "/emk-logo-color.svg" },
   manifest: "/manifest.webmanifest",
 };

@@ -29,11 +29,9 @@ const methods = [
 
 export function ContactSection() {
   const [status, setStatus] = useState<string | null>(null);
-  const [isSubmitting, setIsSubmitting] = useState(false);
 
-  const onSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
+  const onSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    setIsSubmitting(true);
 
     const form = e.currentTarget;
     const formData = new FormData(form);
@@ -43,14 +41,13 @@ export function ContactSection() {
 
     if (!name || !email || !message) {
       setStatus("Please fill in all fields.");
-      setIsSubmitting(false);
       return;
     }
 
-    await new Promise((resolve) => setTimeout(resolve, 800));
-    setStatus("Thanks — I’ll get back to you soon.");
-    setIsSubmitting(false);
-    form.reset();
+    const subject = encodeURIComponent(`Project inquiry from ${name}`);
+    const body = encodeURIComponent(`${message}\n\n— ${name}\n${email}`);
+    window.location.href = `mailto:mainaerick.k@gmail.com?subject=${subject}&body=${body}`;
+    setStatus("Your email app should open with this message ready to send.");
   };
 
   return (
@@ -116,11 +113,10 @@ export function ContactSection() {
               />
               <button
                 type="submit"
-                disabled={isSubmitting}
-                className="inline-flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground text-[15px] font-medium text-background disabled:opacity-60 sm:w-auto sm:px-8"
+                className="inline-flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground text-[15px] font-medium text-background sm:w-auto sm:px-8"
               >
-                {isSubmitting ? "Sending…" : "Send message"}
-                {!isSubmitting && <ArrowUpRight className="h-4 w-4" />}
+                Email this message
+                <ArrowUpRight className="h-4 w-4" />
               </button>
               {status && (
                 <p className="text-sm text-foreground/60">{status}</p>
